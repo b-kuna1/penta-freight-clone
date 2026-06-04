@@ -1,0 +1,117 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.85);
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-container {
+  height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 1.6rem;
+  font-weight: 800;
+
+  color: #0066ff;
+  text-decoration: none;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+
+  color: #1e293b;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 0;
+  height: 2px;
+
+  background: #0066ff;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #0066ff;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.quote-btn {
+  border: none;
+
+  padding: 12px 24px;
+
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #0066ff,
+    #00c2ff
+  );
+
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.quote-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 102, 255, 0.3);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+
+  background: #111827;
+
+  border-radius: 10px;
+}
